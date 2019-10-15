@@ -6,3 +6,4 @@ All tools can have the same modifiers and these are:
 * Fortified - Unbreakable tool.
 * Explosive - Creates harmless explosion where block was broken (will most likely destroy blocks around it).
 * Hasty - Gives player haste on block broken.
+* Phasing - Teleports all items within a small range to the player.
