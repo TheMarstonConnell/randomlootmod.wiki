@@ -6,14 +6,15 @@ One of the items you can get from the cases are Swords, these swords have a rand
 
 The possible traits a sword can have are:
 
-* Poisonous - poisons entity on attack.
-* Weakening - weakens entity on attack.
-* Withering - gives entity wither on attack.
+* Poisonous I & II - poisons entity on attack.
+* Weakening I & II - weakens entity on attack.
+* Withering I & II - gives entity wither on attack.
 * Blinding - blinds entity on attack.
-* Starving - gives entity hunger on attack.
-* Levitating - throws entity into the sky on attack.
-* Slowing - slows entity on attack.
-* Glowing - gives entity the glowing effect on attack.
+* Floating - throws entity into the sky on attack.
+* Slowing I & II - slows entity on attack.
+* Glittering - gives entity the glowing effect on attack.
 * Fortified - unbreakable tool.
-* Leaching - gives player health back based on attacked entity's current health.
-* Bezerker - gives attacker strength on attack.
+* Strong I & II - gives attacker strength on attack.
+* Speed I & II - gives attacker speed on attack.
+* Resistance I & II - gives attacker resistance on attack.
+* Regeneration - gives attacker resistance on attack.
