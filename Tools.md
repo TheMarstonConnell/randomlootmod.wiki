@@ -5,5 +5,6 @@ All tools can have the same modifiers and these are:
 * Auto-Smelt - Gives item that the block broken would drop after it has been smelted.
 * Fortified - Unbreakable tool.
 * Explosive - Creates harmless explosion where block was broken (will most likely destroy blocks around it).
-* Hasty - Gives player haste on block broken.
+* Haste I & II - Gives player haste on block broken.
+* Lucky I & II - Gives player luck on block broken.
 * Phasing - Teleports all items within a small range to the player.
