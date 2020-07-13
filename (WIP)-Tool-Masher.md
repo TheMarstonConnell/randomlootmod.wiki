@@ -1,1 +1,0 @@
-The tool masher works like a furnace but it breaks tools into random shards using flint as fuel.
