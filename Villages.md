@@ -1,0 +1,1 @@
+With the Tool Editor comes a villager who loves to use them. The 'Collector'! He will trade emeralds for cases, chunks, shards and even apply-able traits.
