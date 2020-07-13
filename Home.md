@@ -4,4 +4,4 @@ Loot cases can be found by looting dungeons of all kinds, like nether fortresses
 
 There are 3 tiers of cases: Basic, Golden, and Titan, these cases drop swords, shovels, axes and pickaxes (for now) that have random amounts of hit damage and attack speed. As well as random effects that can apply potion effects to you or your attacker or just making the tool unbreakable. Each tool you receive will have an experience bar and once full your tool will level up and gain better attributes such as attack speed or attack damage!
 
-To get started, kill some mobs or find a dungeon and hope there's a case inside, then right click to open the case!
+To get started, kill some mobs and hope a case drops, then right click to open the case!
