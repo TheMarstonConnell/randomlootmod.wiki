@@ -5,7 +5,7 @@
 * Hastey & Hastier - Gives player haste on use.
 * Lucky & Super Lucky - Gives player luck effect on use.
 * Strong & Stronger - Gives player strength on use.
-* Night Vision - Gives player night vision.
+* Insightful - Gives player night vision.
 * Water Breathing - Gives player water breathing.
 * Regeneration - Gives player regeneration
 * Poisonous & Very Poisonous - poisons entity on attack.
