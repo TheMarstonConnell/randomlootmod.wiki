@@ -1,9 +1,9 @@
-Swords - high attack and fast speed
+Swords - high attack and fast speed (Level up by attacking mobs)
 
-Pickaxes - mining stone
+Pickaxes - mining stone (Level up by breaking blocks)
 
-Shovels - mining ground
+Shovels - mining ground (Level up by breaking blocks)
 
-Axes - super high attack, slow speed - mining wood
+Axes - super high attack, slow speed (Level up by attacking mobs or breaking blocks)
 
-Bows - ranged attack
+Bows - ranged attack (Level up by shooting)
