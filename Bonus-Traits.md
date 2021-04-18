@@ -1,3 +1,5 @@
+For the most up to date list please join the discord: https://discord.com/invite/w7FDgqB
+
 A = Armor, W = Weapon, T = Tool
 * Speedy & Speedier - gives player speed on use. (A)
 * Bouncy & Bouncier - gives player jump boost on use. (A)
